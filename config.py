@@ -11,7 +11,11 @@ from pathlib import Path
 # BASE PATHS
 # =============================================================================
 
-BASE = Path("/Users/mordechai/intellectual_dna")
+# Support both local and installed environments
+try:
+    BASE = Path(__file__).parent
+except:
+    BASE = Path.cwd()
 DATA_DIR = BASE / "data"
 
 # =============================================================================

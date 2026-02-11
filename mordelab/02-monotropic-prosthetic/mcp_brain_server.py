@@ -2991,3 +2991,9 @@ def _prewarm_async():
 if __name__ == "__main__":
     _prewarm_async()
     mcp.run(transport="stdio")
+
+
+def main():
+    """Entry point for package installation."""
+    _prewarm_async()
+    mcp.run(transport="stdio")
